@@ -23,7 +23,7 @@ def generate_text(seed_text,num_words=10):
 
 st.title("Next Word Prediction")
 text_msg=st.text_input("Enter the Starting text:","Hello")
-word_count=st.select_slider("Select the number of next words to generate:",min_value=1,max_value=50,step=1)
+word_count=st.slider("Select the number of next words to generate:",min_value=1,max_value=50,step=1)
 st.divider()
 if st.button("Generate"):
   result=generate_text(text_msg,num_words=word_count)
